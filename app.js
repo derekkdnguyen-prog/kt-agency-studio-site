@@ -1,18 +1,16 @@
 (function () {
   'use strict';
 
-  // ---- Image slots: a missing file leaves an empty frame that names the file ----
-  document.querySelectorAll('.frame img').forEach(function (img) {
-    function empty() {
-      var f = img.closest('.frame');
-      if (f) f.classList.add('empty');
-      img.remove();
-    }
-    if (img.complete && img.naturalWidth === 0) empty();
-    else img.addEventListener('error', empty);
+  // ---- Image slots: show the photo when the file exists, otherwise the coloured block with the file name ----
+  document.querySelectorAll('.ph img, .logo-slot img').forEach(function (img) {
+    var box = img.parentElement;
+    function ok() { box.classList.add('has'); }
+    function missing() { box.classList.add('empty'); img.remove(); }
+    if (img.complete) { if (img.naturalWidth > 0) ok(); else missing(); }
+    else { img.addEventListener('load', ok); img.addEventListener('error', missing); }
   });
 
-  // ---- Language: English is in the HTML, Vietnamese in data-vi ----
+  // ---- Language switch: English lives in the HTML, Vietnamese in data-vi ----
   var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-vi]'));
   nodes.forEach(function (n) { n.setAttribute('data-en', n.textContent); });
   var langBtns = Array.prototype.slice.call(document.querySelectorAll('[data-lang]'));
@@ -22,8 +20,8 @@
     document.documentElement.lang = lang;
     langBtns.forEach(function (b) { b.classList.toggle('on', b.dataset.lang === lang); });
     document.title = lang === 'vi'
-      ? 'KT Agency + KT Studio | Chụp và đăng bởi cùng một đội'
-      : 'KT Agency + KT Studio | Photographed and posted by one team';
+      ? 'KT Agency + KT Studio | Marketing và nhiếp ảnh, chung một đội'
+      : 'KT Agency + KT Studio | Marketing and photography, one team';
     try { localStorage.setItem('kt-lang', lang); } catch (e) { /* storage blocked */ }
   }
   langBtns.forEach(function (b) {
@@ -32,6 +30,46 @@
   var saved = null;
   try { saved = localStorage.getItem('kt-lang'); } catch (e) { /* storage blocked */ }
   if (saved === 'vi') setLang('vi');
+
+  // ---- Tabs: [data-tabs="x"] buttons switch [data-panels="x"] panes ----
+  document.querySelectorAll('[data-tabs]').forEach(function (bar) {
+    var panes = document.querySelector('[data-panels="' + bar.dataset.tabs + '"]');
+    bar.addEventListener('click', function (e) {
+      var btn = e.target.closest('button[data-tab]');
+      if (!btn) return;
+      bar.querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b === btn); });
+      panes.querySelectorAll('[data-pane]').forEach(function (p) {
+        p.classList.toggle('on', p.dataset.pane === btn.dataset.tab);
+      });
+    });
+  });
+
+  // ---- Service filter ----
+  var filter = document.querySelector('[data-filter]');
+  if (filter) {
+    filter.addEventListener('click', function (e) {
+      var btn = e.target.closest('button[data-f]');
+      if (!btn) return;
+      filter.querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b === btn); });
+      document.querySelectorAll('.tool').forEach(function (t) {
+        t.hidden = btn.dataset.f !== 'all' && t.dataset.k !== btn.dataset.f;
+      });
+    });
+  }
+
+  // ---- Hero list: one line lit at a time ----
+  var items = document.querySelectorAll('.hero-list li');
+  if (items.length) {
+    var i = 0;
+    items[0].classList.add('on');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setInterval(function () {
+        items[i].classList.remove('on');
+        i = (i + 1) % items.length;
+        items[i].classList.add('on');
+      }, 1800);
+    }
+  }
 
   // ---- Contact details come from site-config.js ----
   var cfg = window.KT_SITE || {};

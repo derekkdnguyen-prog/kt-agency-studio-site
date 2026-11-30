@@ -13,21 +13,23 @@ Muốn đổi ảnh: tải ảnh mới lên với cùng tên, GitHub sẽ ghi đ
 
 | Tên file | Hiện ở đâu | Khổ ảnh | Kích thước nên dùng |
 |---|---|---|---|
-| `sheet-01.jpg` … `sheet-06.jpg` | Bảng duyệt ảnh ở đầu trang (6 khung) | đứng 4:5 | 800 × 1000 |
-| `sheet-04.jpg` | Khung được khoanh đỏ, và hiện lại ở thẻ "bài đăng" | đứng 4:5 | 800 × 1000 |
-| `wide-1.jpg` | Ảnh ngang tràn màn hình giữa trang | ngang 21:9 | 2400 × 1030 |
-| `studio-portraits.jpg` | Dịch vụ · Chân dung | đứng 4:5 | 800 × 1000 |
-| `studio-branding.jpg` | Dịch vụ · Thương hiệu và chân dung công việc | đứng 4:5 | 800 × 1000 |
-| `studio-fashion.jpg` | Dịch vụ · Thời trang và tạp chí | đứng 4:5 | 800 × 1000 |
-| `studio-couples.jpg` | Dịch vụ · Cặp đôi và đính hôn | đứng 4:5 | 800 × 1000 |
-| `studio-family.jpg` | Dịch vụ · Gia đình | đứng 4:5 | 800 × 1000 |
-| `studio-wedding.jpg` | Dịch vụ · Cưới và cầu hôn | đứng 4:5 | 800 × 1000 |
-| `work-1.jpg` | Tác phẩm · ô lớn bên trái | ngang 4:3 | 1600 × 1200 |
-| `work-2.jpg`, `work-3.jpg` | Tác phẩm · hai ô nhỏ | ngang 3:2 | 1200 × 800 |
+| `hero.jpg` | Ảnh nền lớn ở đầu trang | ngang | 2400 × 1400 |
+| `closing.jpg` | Ảnh nền khối "Đặt lịch gọi" cuối trang | ngang | 2400 × 1400 |
+| `logo-1.png` … `logo-5.png` | Hàng logo khách dưới đầu trang | nền trong suốt | cao 120 px |
+| `tab-agency.jpg`, `tab-studio.jpg`, `tab-web.jpg`, `tab-ads.jpg`, `tab-care.jpg` | Ảnh trong năm tab dịch vụ | ngang 3:2 | 1600 × 1070 |
+| `bento-1.jpg` | Ô "Một buổi chụp là đủ để bắt đầu" | ngang 3:2 | 1200 × 800 |
+| `studio-portraits.jpg` | Chụp hình · Chân dung | đứng 4:5 | 1000 × 1250 |
+| `studio-branding.jpg` | Chụp hình · Thương hiệu và chân dung công việc | đứng 4:5 | 1000 × 1250 |
+| `studio-fashion.jpg` | Chụp hình · Thời trang và tạp chí | đứng 4:5 | 1000 × 1250 |
+| `studio-couples.jpg` | Chụp hình · Cặp đôi và đính hôn | đứng 4:5 | 1000 × 1250 |
+| `studio-family.jpg` | Chụp hình · Gia đình | đứng 4:5 | 1000 × 1250 |
+| `studio-wedding.jpg` | Chụp hình · Cưới và cầu hôn | đứng 4:5 | 1000 × 1250 |
+| `work-1.jpg`, `work-2.jpg`, `work-3.jpg` | Tác phẩm | ngang 16:9 | 1600 × 900 |
 
 Lưu ý về ảnh:
 
-- Sáu ảnh `sheet-01` đến `sheet-06` nên lấy từ **cùng một buổi chụp của một khách**, vì phần này kể chuyện "một buổi chụp, chọn một tấm, đăng lên". `sheet-04` là tấm đẹp nhất.
+- `hero.jpg` và `closing.jpg` có chữ trắng đè lên, nên chọn ảnh tối hoặc có vùng trống bên trái.
+- Logo khách chỉ đăng khi khách đã đồng ý. Trang tự chuyển logo sang màu trắng.
 - Mỗi ảnh nên dưới 500 KB để trang tải nhanh. Xuất JPG chất lượng khoảng 80%.
 - Chỉ dùng ảnh KT chụp và khách đã đồng ý cho đăng.
 
@@ -46,6 +48,7 @@ Lưu ý về ảnh:
 Những chỗ đang chờ nội dung thật:
 
 - Mục **Tác phẩm**: `Client name 1`, `2`, `3` và dòng mô tả bên dưới.
+- Mục **Khách nói gì**: ba ô lời nhận xét. Chỉ điền lời thật của khách.
 - Mọi con số giá ở mục **Giá** phải do Derek duyệt trước khi đổi.
 
 ## 3. Sửa thông tin liên hệ
