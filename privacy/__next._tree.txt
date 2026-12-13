@@ -5,4 +5,4 @@
 :HL["/kt-agency-studio-site/_next/static/media/bvp_800_italic-s.p.2w5at6o4jjqw0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"privacy","h":96,"c":"$Q2"}]]
-0:{"b":"1uQfxMiziafBAw-Pw8Wpu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1BBMLBNAQdUHiSoXHaNOq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
