@@ -1,8 +1,8 @@
-:HL["/kt-agency-studio-site/_next/static/chunks/19phu0yyc-q16.css","style"]
+:HL["/kt-agency-studio-site/_next/static/chunks/34ozwipyx4z99.css","style"]
 :HL["/kt-agency-studio-site/_next/static/media/bvp_400-s.p.19fn_nsidnous.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kt-agency-studio-site/_next/static/media/bvp_600-s.p.076r4lhepcnqo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kt-agency-studio-site/_next/static/media/bvp_700-s.p.2q6i5oi91ug6_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kt-agency-studio-site/_next/static/media/bvp_800_italic-s.p.2w5at6o4jjqw0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"agency","h":96,"c":"$Q2"}]]
-0:{"b":"F1_kQ8QHVyaPAMPgOXFqU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"KMRErNU3mOcacpOFanT5W","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
