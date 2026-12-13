@@ -1,4 +1,4 @@
-:HL["/kt-agency-studio-site/_next/static/chunks/34ozwipyx4z99.css","style"]
+:HL["/kt-agency-studio-site/_next/static/chunks/0whhrsm_nq611.css","style"]
 :HL["/kt-agency-studio-site/_next/static/media/bvp_400-s.p.19fn_nsidnous.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kt-agency-studio-site/_next/static/media/bvp_600-s.p.076r4lhepcnqo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kt-agency-studio-site/_next/static/media/bvp_700-s.p.2q6i5oi91ug6_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"kt-brand-system","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":262240,"c":"$Q2"}]]
-0:{"b":"KMRErNU3mOcacpOFanT5W","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"nZJHEKwx1ZHWWnCLAQZtf","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
