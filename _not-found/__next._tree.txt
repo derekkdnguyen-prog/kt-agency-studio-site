@@ -1,4 +1,4 @@
 :HL["/kt-agency-studio-site/_next/static/chunks/3a_iv_q42rz6p.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"cSyNcQD6WKgbHwKyXxFXn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"BJRVTebNZboTmjwdmej3p","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
