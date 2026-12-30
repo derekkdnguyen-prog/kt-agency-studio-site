@@ -1,4 +1,4 @@
-:HL["/kt-agency-studio-site/_next/static/chunks/2oefcxxxlhq-f.css","style"]
+:HL["/kt-agency-studio-site/_next/static/chunks/41jqj0xxwz_y9.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"LPd5uPIJBqy7_RnVYfHfB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"vW_Q-W_JPb_z6tZo2-vwk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
